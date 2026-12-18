@@ -1,0 +1,255 @@
+{
+ "produk": [
+  [
+   "Kukiko Keychain Plush Corn Yx25815",
+   "Gramedia",
+   49000,
+   50,
+   "Mainan",
+   "7 terjual",
+   "🌽",
+   "c:\\python\\gramedia\\foto_produk\\0_Plush corn.jpg"
+  ],
+  [
+   "Eversac Backpack Junio Omega Navy",
+   "Gramedia",
+   429000,
+   60,
+   "Tas",
+   "5 terjual",
+   "🎒",
+   "c:\\python\\gramedia\\foto_produk\\1_Samsonite Paralux Bt Everyday Backpack in Black Blue.jpg"
+  ],
+  [
+   "Kukiko Keychain Plush Flower Bear",
+   "Gramedia",
+   59900,
+   50,
+   "Mainan",
+   "5 terjual",
+   "🧸",
+   "c:\\python\\gramedia\\foto_produk\\2_1126111081816253327.jpg"
+  ],
+  [
+   "Piknik Backpack Capetown Grey",
+   "Gramedia",
+   379000,
+   50,
+   "Tas",
+   "8 terjual",
+   "🎒",
+   "c:\\python\\gramedia\\foto_produk\\3_Larkson NO 6 - Rugzak - grau_grijs - Zalando_nl.jpg"
+  ],
+  [
+   "Kukiko Keychain Plush Fries",
+   "Gramedia",
+   59900,
+   50,
+   "Mainan",
+   "3 terjual",
+   "🍟",
+   "c:\\python\\gramedia\\foto_produk\\4_Snacklings Food Backpack Plush Clips - 12 Pieces Per Retail Ready Display 27173.jpg"
+  ],
+  [
+   "Eversac Backpack X Pakai Lagi",
+   "Gramedia",
+   439000,
+   60,
+   "Tas",
+   "5 terjual",
+   "🎒",
+   "c:\\python\\gramedia\\foto_produk\\5_[PRELOVED] pay first, get first ✨ Yg mau bisa….jpg"
+  ],
+  [
+   "Petualangan Tintin: Di Tanah Sovyet",
+   "Herge",
+   109000,
+   25,
+   "Buku",
+   "400+ terjual",
+   "📘",
+   "c:\\python\\gramedia\\foto_produk\\6_Tintin - In The Land of the Soviets.jpg"
+  ],
+  [
+   "Petualangan Tintin: Cerutu Sang Firaun",
+   "Herge",
+   99000,
+   25,
+   "Buku",
+   "100+ terjual",
+   "📗",
+   "c:\\python\\gramedia\\foto_produk\\7_1027383733762231669.jpg"
+  ],
+  [
+   "Petualangan Tintin: Tintin Di Congo",
+   "Herge",
+   99000,
+   25,
+   "Buku",
+   "200+ terjual",
+   "📙",
+   "c:\\python\\gramedia\\foto_produk\\8_Tintin and the Picaros.jpg"
+  ],
+  [
+   "Petualangan Tintin: Pulau Hitam",
+   "Herge",
+   99000,
+   25,
+   "Buku",
+   "100+ terjual",
+   "📕",
+   null
+  ],
+  [
+   "Petualangan Tintin: Tintin & Picaros",
+   "Herge",
+   99000,
+   25,
+   "Buku",
+   "500+ terjual",
+   "📘",
+   null
+  ],
+  [
+   "Petualangan Tintin: Si Kuping Belah",
+   "Herge",
+   99000,
+   25,
+   "Buku",
+   "200+ terjual",
+   "📗",
+   null
+  ],
+  [
+   "Gramedia Paper Bag 2 Side M 2025",
+   "Gramedia",
+   3000,
+   0,
+   "Stationery",
+   "10rb+ terjual",
+   "🛍️",
+   null
+  ],
+  [
+   "Gramedia Shopping Bag",
+   "Gramedia",
+   9900,
+   0,
+   "Stationery",
+   "200+ terjual",
+   "👜",
+   null
+  ],
+  [
+   "Estudee Origami Paper 50 Sheets",
+   "Gramedia",
+   18800,
+   0,
+   "Stationery",
+   "1 terjual",
+   "📄",
+   null
+  ],
+  [
+   "Color Pen Estudee Kurikku Blue",
+   "Gramedia",
+   8900,
+   30,
+   "Stationery",
+   "70+ terjual",
+   "🖊️",
+   null
+  ],
+  [
+   "Origami Faber Castell Washi Paper",
+   "Gramedia",
+   23000,
+   0,
+   "Stationery",
+   "3 terjual",
+   "🎨",
+   null
+  ],
+  [
+   "Crayon Faber Hexagonal Oil P48",
+   "Gramedia",
+   194000,
+   0,
+   "Stationery",
+   "1 terjual",
+   "🖍️",
+   null
+  ],
+  [
+   "Laut Bercerita",
+   "Leila S. Chudori",
+   119000,
+   10,
+   "Buku",
+   "300+ terjual",
+   "📖",
+   null
+  ],
+  [
+   "Kukiko Vinlaa Puzzle Wish",
+   "Gramedia",
+   79000,
+   30,
+   "Mainan",
+   "12 terjual",
+   "🧩",
+   null
+  ],
+  [
+   "Pulpen Estudee Chiik",
+   "Gramedia",
+   12000,
+   0,
+   "Stationery",
+   "40+ terjual",
+   "🖊️",
+   null
+  ]
+ ],
+ "users": {
+  "demo@gramedia.com": {
+   "nama": "Demo Gramedia",
+   "pw": "123456"
+  }
+ },
+ "pesanan": [
+  {
+   "no": "GM2612154770",
+   "tgl": "2026-12-15T20:16:58.993039",
+   "batas": "2026-12-16T20:16:58.993039",
+   "items": [
+    [
+     "Petualangan Tintin: Cerutu Sang Firaun",
+     74250,
+     1
+    ]
+   ],
+   "sub": 74250,
+   "ongkir": 25000,
+   "kurir": "Instan - GoSend",
+   "biaya": 5000,
+   "diskon": 0,
+   "total": 104250,
+   "bayar": "COD (Bayar di Tempat)",
+   "alamat": {
+    "nama": "Demo Gramedia",
+    "hp": "09284782",
+    "alamat": "raya"
+   },
+   "catatan": "",
+   "resi": "GMR5788816702",
+   "kode": "",
+   "status": "Selesai"
+  }
+ ],
+ "alamat": {
+  "nama": "Demo Gramedia",
+  "hp": "09284782",
+  "alamat": "raya"
+ }
+}
